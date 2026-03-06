@@ -95,7 +95,7 @@ const Calculator = () => {
                     variants={fadeInUp}
                     style={{ backgroundColor: 'var(--bg-secondary)', borderRadius: '12px', padding: '3rem', border: '1px solid var(--border-color)', boxShadow: '0 10px 30px rgba(0,0,0,0.5)' }}
                 >
-                    <form style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
+                    <form className="calculator-form">
 
                         <div style={{ gridColumn: '1 / -1' }}>
                             <label style={{ display: 'block', color: 'var(--text-secondary)', marginBottom: '0.5rem', fontSize: '0.875rem' }}>Property Price (AED)</label>
@@ -178,7 +178,7 @@ const Calculator = () => {
 
                         <form onSubmit={handleSubmitLead} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                             <input type="text" placeholder="Full Name" className="form-control" required value={formData.name} onChange={e => setFormData({ ...formData, name: e.target.value })} />
-                            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                            <div className="lead-form-grid">
                                 <input type="email" placeholder="Email Address" className="form-control" required value={formData.email} onChange={e => setFormData({ ...formData, email: e.target.value })} />
                                 <input type="tel" placeholder="Phone Number" className="form-control" required value={formData.phone} onChange={e => setFormData({ ...formData, phone: e.target.value })} />
                             </div>

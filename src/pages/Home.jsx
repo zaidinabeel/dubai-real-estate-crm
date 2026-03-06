@@ -94,7 +94,6 @@ const Home = () => {
                         <a href="#guide" className="btn btn-primary">
                             Get the 2026 ROI Guide
                         </a>
-                        <span style={{ margin: '0 10px' }}></span>
                         <a href="#properties" className="btn btn-outline">
                             View Off-Plan Projects
                         </a>

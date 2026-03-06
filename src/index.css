@@ -55,9 +55,11 @@ h6 {
 }
 
 .title-large {
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
-  line-height: 1.1;
+  font-size: clamp(2rem, 8vw, 4.5rem);
+  line-height: 1.2;
   margin-bottom: 1.5rem;
+  word-break: break-word;
+  /* Prevent long words from breaking layout */
 }
 
 .subtitle {
@@ -68,8 +70,9 @@ h6 {
 }
 
 .section-title {
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.75rem, 6vw, 3rem);
   margin-bottom: 3rem;
+  word-break: break-word;
 }
 
 /* Buttons */
@@ -134,11 +137,19 @@ h6 {
   z-index: -1;
 }
 
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
 .hero-stats {
   display: flex;
   justify-content: center;
-  gap: 4rem;
-  margin-top: 4rem;
+  gap: 2rem;
+  margin-top: 3rem;
   flex-wrap: wrap;
 }
 
@@ -282,6 +293,18 @@ h6 {
   background-color: rgba(197, 160, 89, 0.1);
   color: var(--accent-gold);
   border: 1px solid var(--accent-gold);
+}
+
+.calculator-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.lead-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
 }
 
 /* Floating WhatsApp */
@@ -510,7 +533,7 @@ h6 {
   .section,
   .hero,
   .lead-section {
-    padding: 3rem 0;
+    padding: 6rem 0 3rem 0;
   }
 
   .desktop-only {
@@ -555,9 +578,10 @@ h6 {
 
   .hero-grid,
   .features-grid,
-  .calculator-form {
+  .calculator-form,
+  .lead-form-grid {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 1.5rem;
   }
 
   .lead-container {
@@ -566,6 +590,15 @@ h6 {
 
   .property-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    padding: 0 1rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
   }
 
   .property-stats {
